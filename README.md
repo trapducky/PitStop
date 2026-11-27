@@ -1,3 +1,3 @@
-# PitsStop
+# PitStop
 #### OBD2 reader, maintenance predictor, Carplay extension/Copilot 
 Currently Building... 
