@@ -6,3 +6,10 @@
 //
 
 import Foundation
+protocol OBDDataSource: AnyObject{
+    var latestReading: CarReading? {
+        get
+    }
+    func connect()
+    func disconnect()
+}
